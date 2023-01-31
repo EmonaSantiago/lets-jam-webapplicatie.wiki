@@ -6,4 +6,4 @@ Navigeer door de wiki heen!
 * [🎨Ontwerpen](https://github.com/EmonaSantiago/lets-jam-webapplicatie/wiki/%F0%9F%8E%A8Ontwerpen)
 * [👩🏻‍💻Bouwen](https://github.com/EmonaSantiago/lets-jam-webapplicatie/wiki/Bouwen)
 * [✍️Testen](https://github.com/EmonaSantiago/lets-jam-webapplicatie/wiki/Testen)
-* [🛠Integreren]()
+* [🛠Integreren](https://github.com/EmonaSantiago/lets-jam-webapplicatie/wiki/Integreren)
